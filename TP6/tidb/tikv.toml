@@ -1,0 +1,12 @@
+mkdir -p ~/tidb
+cat > ~/tidb/tikv.toml <<'EOF'
+# Varios TiKV en una sola máquina chica
+memory-usage-limit = "768MiB"
+
+[storage]
+reserve-space = "0MiB"
+reserve-raft-space = "0MiB"
+
+[storage.block-cache]
+capacity = "256MiB"
+EOF
