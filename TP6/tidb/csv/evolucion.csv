@@ -1,0 +1,15 @@
+id_historia_clinica,nro_evolucion,estado_paciente,descripcion
+1,1,Estable,"Control de rutina, sin novedades"
+1,2,Pendiente de control,Queda pendiente un proximo control
+2,1,Estable,"Primer control de la obra social, paciente estable"
+2,2,Estable,Continua con el tratamiento habitual
+3,1,Cierre de herida completo,Herida superficial cicatrizada sin complicaciones
+3,2,En seguimiento,"Cuadro de ansiedad leve, en seguimiento por psicologia"
+4,1,Mejorando,"Contusion leve en miembro inferior, en mejoria"
+4,2,Sin cambios,Se mantiene el mismo cuadro que la evolucion anterior
+5,1,Estable,"Primera visita de enfermeria, sin complicaciones"
+6,1,Mejorando,"Control nutricional, buena adherencia al plan"
+7,1,Estable,"Sesion de kinesiologia, buena movilidad recuperada"
+8,1,Pendiente de control,"Paciente sin antecedentes relevantes, a la espera de la primera consulta"
+9,1,Estable,"Primer control general, sin hallazgos de relevancia"
+10,1,En seguimiento,Comienza plan de seguimiento psicologico
