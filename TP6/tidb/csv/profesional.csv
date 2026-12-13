@@ -1,0 +1,11 @@
+legajo,tipo_doc,nro_doc,sexo,nombre,apellido,fecha_nacimiento,matricula,fecha_vencimiento_matricula,direccion_calle,direccion_nro,telefono,tipo_profesional
+LEG001,DNI,30111111,M,Mariano,Perez,1985-03-14,MP12345,2027-12-31,Av. Argentina,450,2994001111,medico
+LEG002,DNI,30222222,F,Sofia,Gomez,1990-07-02,MP54321,2027-06-30,San Martin,120,2994002222,medico
+LEG003,DNI,30333333,F,Laura,Diaz,1992-11-20,NULL,NULL,Roca,80,2994003333,enfermero
+LEG004,DNI,30444444,M,Diego,Suarez,1988-01-09,NULL,NULL,Mitre,250,2994004444,psicologo
+LEG005,DNI,30555555,F,Valeria,Paz,1991-04-22,NULL,NULL,Alberdi,60,2994005555,enfermero
+LEG006,DNI,30666666,M,Pablo,Ruiz,1987-08-30,MN2211,2028-02-28,Independencia,210,2994006666,nutricionista
+LEG007,DNI,30777777,F,Carla,Nunez,1993-10-05,NULL,NULL,Sarmiento,15,2994007777,kinesiologo
+LEG008,DNI,30888888,M,Ricardo,Molina,1982-06-17,MP99887,2027-09-30,Rivadavia,330,2994008888,medico
+LEG009,DNI,30999999,F,Antonella,Vega,1994-02-11,NULL,NULL,Chacabuco,95,2994009999,enfermero
+LEG010,DNI,31000000,M,Julian,Castro,1986-12-03,NULL,NULL,Olascoaga,40,2994010000,psicologo
