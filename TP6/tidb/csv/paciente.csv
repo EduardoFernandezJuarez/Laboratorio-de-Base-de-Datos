@@ -1,0 +1,11 @@
+tipo_doc,nro_doc,sexo,nombre,apellido,fecha_nacimiento,direccion_calle,direccion_nro,nro_afiliado,fecha_afiliado,localidad,telefono
+DNI,28111000,M,Hector,Gimenez,1965-01-28,Pellegrini,402,AF-007,2019-12-01,General Roca,2994707070
+DNI,28555666,M,Jorge,Martinez,1960-09-23,Belgrano,300,AF-002,2019-03-01,General Roca,2994202020
+DNI,30111222,F,Maria,Lopez,1975-05-10,Colon,145,AF-001,2020-01-15,Neuquen,2994101010
+DNI,32888999,F,Valentina,Ruiz,1979-07-14,Entre Rios,18,AF-006,2017-09-12,Cipolletti,2994606060
+DNI,33555111,M,Franco,Medina,1983-06-25,Rivadavia,210,AF-009,2016-04-18,Neuquen,2994909090
+DNI,34777222,F,Rocio,Alvarez,1991-11-02,Tucuman,88,AF-010,2021-08-30,Cipolletti,2994111222
+DNI,35444555,M,Diego,Fernandez,1980-02-18,Mitre,250,AF-004,2018-11-05,Allen,2994404040
+DNI,39222444,F,Carolina,Benitez,1999-09-19,Moreno,33,AF-008,2023-02-14,Allen,2994808080
+DNI,40222333,F,Sofia,Torres,1998-12-01,Alsina,55,AF-003,2022-07-10,Cipolletti,2994303030
+DNI,41666777,X,Alex,Romero,1995-03-09,9 de Julio,77,AF-005,2021-05-20,Neuquen,2994505050
